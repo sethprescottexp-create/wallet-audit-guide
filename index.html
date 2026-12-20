@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Step-by-step guide to tracing your Neyra / Neyro wallet history on FunkyIT63's free read-only BNB Smart Chain portal and downloading a CPA-ready PDF report.">
+  <title>Read-Only BNB Wallet Audit Guide — aurumpa.onrender.com</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("wallet-audit-theme");
+        document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to guide</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#main">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-host">aurumpa.onrender.com</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-page">Wallet Audit Guide</span>
+      </a>
+      <div class="topbar-actions">
+        <span class="pill pill-success">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 5 6.2v5.3c0 4.3 2.8 7.4 7 8.9 4.2-1.5 7-4.6 7-8.9V6.2L12 3.5Z"/><path d="m9 12 2 2 4-4"/></svg>
+          100% READ-ONLY
+        </span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 13.2A6.4 6.4 0 0 1 10.8 4.8 7.2 7.2 0 1 0 19.2 14a6.3 6.3 0 0 1-2.7-.8Z"/></svg>
+          <span class="theme-label-light">Light</span>
+          <span class="theme-label-dark">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="card hero">
+      <p class="eyebrow">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.25"/><path d="m16 16 4 4"/></svg>
+        BNB SMART CHAIN · PUBLIC 0X ADDRESS LOOKUP
+      </p>
+      <h1>BNB Smart Chain Wallet Audit Guide</h1>
+      <p class="lede">Step-by-step guide to tracing your Neyra / Neyro wallet history on FunkyIT63's free read-only portal and downloading a CPA-ready PDF report.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://aurumpa.onrender.com" target="_blank" rel="noopener noreferrer">
+          Open aurumpa.onrender.com
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+        </a>
+        <button class="btn btn-secondary" id="copy-portal" type="button">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="10" height="10" rx="1.6"/><path d="M15.5 8.5V6.6A1.6 1.6 0 0 0 13.9 5H6.6A1.6 1.6 0 0 0 5 6.6v7.3A1.6 1.6 0 0 0 6.6 15.5H8.5"/></svg>
+          <span id="copy-portal-label">Copy Portal Link</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="overview-title">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.25"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+        </span>
+        <div>
+          <h2 id="overview-title">What This Tool Does</h2>
+          <p class="section-sub">A quick plain-English overview before you start.</p>
+        </div>
+      </div>
+      <div class="overview-grid">
+        <article class="mini-card">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12s3.3-6.2 9.2-6.2S21.2 12 21.2 12s-3.3 6.2-9.2 6.2S2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="2.4"/></svg>
+            Free, Read-Only Blockchain Scan
+          </h3>
+          <p><a href="https://aurumpa.onrender.com" target="_blank" rel="noopener noreferrer">aurumpa.onrender.com</a> is a free, read-only BNB Smart Chain (<code>0x</code>) wallet audit tool that scans your public wallet address on the blockchain — no wallet connection and no private keys ever required.</p>
+        </article>
+        <article class="mini-card">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.8h7.2L19 8.6V20.2H7V3.8Z"/><path d="M14.2 3.8V8.6H19"/><path d="M9.4 12.2h5.2M9.4 15.4h5.2"/></svg>
+            Full Neyro Trace + CPA-Ready PDF
+          </h3>
+          <p>Automatically traces Legacy Neyra &amp; Neyro V3 deposits, Pancake V3 pool payouts, and any unauthorized/phished drain transfers, then generates a clean CPA-ready PDF report.</p>
+        </article>
+        <article class="mini-card">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="7.2" width="12.4" height="10.4" rx="1.8"/><path d="M8 7.2V6.1A1.8 1.8 0 0 1 9.8 4.3h8.6A1.8 1.8 0 0 1 20.2 6.1v8.2a1.8 1.8 0 0 1-1.8 1.8h-1.2"/></svg>
+            Trace Multiple Wallets in One Account
+          </h3>
+          <p>If you used more than one BNB wallet for Neyro, you can run traces on <strong>multiple wallets inside the same account</strong> and download a separate PDF report for each one.</p>
+        </article>
+        <article class="mini-card mini-card-warn">
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2 21 19.4H3L12 4.2Z"/><path d="M12 10v4.2"/><path d="M12 16.8h.01"/></svg>
+            BNB Smart Chain (0x) Only
+          </h3>
+          <p>Works for self-custody BNB Smart Chain (<code>0x...</code>) wallets only. It does <strong>not</strong> scan Tron (<code>T...</code>) wallets or centralized exchange accounts like Coinbase or Uphold.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="trust-row" aria-label="Trust highlights">
+      <article class="trust-card">
+        <span class="trust-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M2.8 12s3.3-6.2 9.2-6.2S21.2 12 21.2 12s-3.3 6.2-9.2 6.2S2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="2.4"/></svg>
+        </span>
+        <div>
+          <h2>100% Read-Only</h2>
+          <p>No wallet connection needed</p>
+        </div>
+      </article>
+      <article class="trust-card">
+        <span class="trust-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="5" y="10.2" width="14" height="9.2" rx="1.8"/><path d="M8.2 10.2V8.1a3.8 3.8 0 0 1 7.6 0v2.1"/></svg>
+        </span>
+        <div>
+          <h2>Public 0x Address Only</h2>
+          <p>Never enter private keys or seeds</p>
+        </div>
+      </article>
+      <article class="trust-card">
+        <span class="trust-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M7 3.8h7.2L19 8.6V20.2H7V3.8Z"/><path d="M14.2 3.8V8.6H19"/><path d="M9.4 12.2h5.2M9.4 15.4h5.2"/></svg>
+        </span>
+        <div>
+          <h2>CPA-Ready PDF</h2>
+          <p>Full on-chain activity ledger</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="steps-title">
+      <div class="section-head">
+        <span class="step-num">01</span>
+        <div>
+          <h2 id="steps-title">Simple 4-Step Walkthrough</h2>
+          <p class="section-sub">Check off each step as you go to track your progress.</p>
+        </div>
+      </div>
+      <div class="progress-row">
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="progress-bar" aria-label="Walkthrough progress">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span class="pill pill-success" id="progress-pill">0 of 4 done</span>
+      </div>
+      <ol class="steps">
+        <li>
+          <label class="step">
+            <input type="checkbox" data-step="1">
+            <span class="step-body">
+              <strong>Step 1: Open the Wallet Audit Portal</strong>
+              <span>Go to <a href="https://aurumpa.onrender.com" target="_blank" rel="noopener noreferrer">https://aurumpa.onrender.com</a> and sign up or log in.</span>
+            </span>
+          </label>
+        </li>
+        <li>
+          <label class="step">
+            <input type="checkbox" data-step="2">
+            <span class="step-body">
+              <strong>Step 2: Copy your public BNB Smart Chain (<code>0x...</code>) address</strong>
+              <span>Copy your public <code>0x...</code> wallet address from MetaMask, Trust Wallet, SafePal, Exodus, or TokenPocket. <strong>Never copy or paste your private key or seed phrase.</strong></span>
+            </span>
+          </label>
+        </li>
+        <li>
+          <label class="step">
+            <input type="checkbox" data-step="3">
+            <span class="step-body">
+              <strong>Step 3: Paste the address &amp; hit Go</strong>
+              <span>Paste your public <code>0x...</code> address into the lookup box on the portal and click <strong>Go</strong>. Repeat for every BNB wallet you used (you can trace multiple wallets inside the same account).</span>
+            </span>
+          </label>
+        </li>
+        <li>
+          <label class="step">
+            <input type="checkbox" data-step="4">
+            <span class="step-body">
+              <strong>Step 4: Review your breakdown &amp; download the PDF report</strong>
+              <span>Review your full on-chain reconciliation and download the <strong>PDF report</strong> for your personal records and CPA/taxes.</span>
+            </span>
+          </label>
+        </li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="report-title">
+      <div class="section-head">
+        <span class="step-num">02</span>
+        <div>
+          <h2 id="report-title">Actual Report Preview (Personal Info Blurred)</h2>
+          <p class="section-sub">Page 1 of a real FunkyIT63 Financial Audit &amp; Asset Recovery Report.</p>
+        </div>
+      </div>
+      <figure class="paper-frame">
+        <button class="paper-open" id="open-report" type="button" aria-haspopup="dialog" aria-controls="report-lightbox">
+          <img src="/redacted-audit-report.png" width="1241" height="1754" alt="Page 1 of a FunkyIT63 Financial Audit and Asset Recovery Report with personal information, wallet addresses, and dollar totals blurred out.">
+        </button>
+        <figcaption>
+          <button class="btn btn-secondary zoom-btn" id="zoom-report" type="button">Click to Zoom / View Full Size</button>
+          <p>All personal info, wallet addresses, audit references, block numbers, timestamps, transaction hashes, and dollar totals are blurred out. <a href="https://aurumpa.onrender.com" target="_blank" rel="noopener noreferrer">aurumpa.onrender.com</a> is an independent community tool and is not affiliated with any government agency.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="card" aria-labelledby="dates-title">
+      <div class="section-head">
+        <span class="step-num">03</span>
+        <div>
+          <h2 id="dates-title">Key Dates to Keep on Your Radar</h2>
+          <p class="section-sub">Two dates worth putting on the calendar while you pull records.</p>
+        </div>
+      </div>
+      <div class="dates">
+        <article class="date-card">
+          <p class="date-kicker">Monday, Dec 21, 2026</p>
+          <h3>Community Check-In Opens</h3>
+          <p>A good time to pull and verify all of your BNB wallet records.</p>
+        </article>
+        <article class="date-card date-card-warn">
+          <p class="date-kicker">January 4, 2027</p>
+          <h3>Hard Stop — DARA Wallet Analysis</h3>
+          <p>Deadline for updated DARA Wallet Analysis submissions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="help-title">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.25"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1.1.9-1.1 1.8"/><path d="M12 16.6h.01"/></svg>
+        </span>
+        <div>
+          <h2 id="help-title">Need Help? Use AI</h2>
+          <p class="section-sub">A screenshot of a public address or report page is enough to get unstuck.</p>
+        </div>
+      </div>
+      <p class="help-copy">If you get stuck finding your public <code>0x...</code> wallet address or reading your report, take a screenshot (never of a seed phrase or private key) and drop it into <strong>ChatGPT, Claude, or Grok</strong> and ask it to walk you through one step at a time.</p>
+      <aside class="security-callout" role="note">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2 21 19.4H3L12 4.2Z"/><path d="M12 10v4.2"/><path d="M12 16.8h.01"/></svg>
+        <p><strong>Security Rule:</strong> Never share, paste, or show your Private Key or 12/24-word Seed Phrase with ANY person or ANY AI — only your public <code>0x...</code> address is ever needed for a read-only lookup.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Independent community companion guide for the free read-only portal at <a href="https://aurumpa.onrender.com" target="_blank" rel="noopener noreferrer">aurumpa.onrender.com</a>. No wallet connection. No private keys.</p>
+  </footer>
+
+  <div class="lightbox" id="report-lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox-bar">
+        <h2 id="lightbox-title">Report preview — personal info blurred</h2>
+        <div class="lightbox-actions">
+          <button class="btn btn-secondary" id="lightbox-zoom" type="button">Zoom in</button>
+          <button class="btn btn-secondary" id="close-lightbox" type="button">Close</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img src="/redacted-audit-report.png" width="1241" height="1754" alt="Full-size preview of the redacted FunkyIT63 audit report, page 1.">
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
